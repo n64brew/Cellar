@@ -592,13 +592,6 @@
             "DisplayName": "dr.ludos",
             "Image": ""
         },
-        "ealdeguer": {
-            "Credits": [
-                "n64brew-gamejam2021/FissionFailure64"
-            ],
-            "DisplayName": "ealdeguer",
-            "Image": ""
-        },
         "gamemasterplc": {
             "Credits": [
                 "n64brew-gamejam2021/Asteroids64",
@@ -705,7 +698,8 @@
         },
         "manuhoz": {
             "Credits": [
-                "n64brew-gamejam2025/DamN64"
+                "n64brew-gamejam2025/DamN64",
+                "n64brew-gamejam2021/FissionFailure64"
             ],
             "DisplayName": "manuhoz",
             "Image": ""
@@ -865,18 +859,12 @@
         },
         "vieux": {
             "Credits": [
+                "n64brew-gamejam2025/DamN64",
                 "n64brew-gamejam2021/FissionFailure64",
                 "n64brew-gamejam2020/Sblobber64"
             ],
             "DisplayName": "vieux",
-            "Image": ""
-        },
-        "vieuxvrgl117": {
-            "Credits": [
-                "n64brew-gamejam2025/DamN64"
-            ],
-            "DisplayName": "vieux - vrgl117",
-            "Image": ""
+            "Image": "images/vieux.png"
         },
         "visualculture": {
             "Credits": [
