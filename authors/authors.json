@@ -865,17 +865,11 @@
         },
         "vieux": {
             "Credits": [
+                "n64brew-gamejam2025/DamN64",
                 "n64brew-gamejam2021/FissionFailure64",
                 "n64brew-gamejam2020/Sblobber64"
             ],
             "DisplayName": "vieux",
-            "Image": ""
-        },
-        "vieuxvrgl117": {
-            "Credits": [
-                "n64brew-gamejam2025/DamN64"
-            ],
-            "DisplayName": "vieux - vrgl117",
             "Image": ""
         },
         "visualculture": {
