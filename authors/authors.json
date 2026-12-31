@@ -607,6 +607,13 @@
             "DisplayName": "gamemasterplc",
             "Image": ""
         },
+        "gmcnaught": {
+            "Credits": [
+                "original/CaptureTheFlag"
+            ],
+            "DisplayName": "gmcnaught",
+            "Image": ""
+        },
         "hashalon": {
             "Credits": [
                 "n64brew-gamejam2025/Untitledracinggame"
