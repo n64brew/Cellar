@@ -2499,7 +2499,48 @@
             "Description": "Pretty self explanatory, original games made for the N64.",
             "DisplayName": "Original Games",
             "Index": 0,
-            "Pages": null
+            "Pages": {
+                "CaptureTheFlag": {
+                    "AIDisclosure": "Claude Code was used to write most of the game's code and tools, including the scripts that generate the title lettering and sound effects. The stage backdrops are from a third-party art pack whose artist used AI generated images as reference.",
+                    "AgeRating": "All",
+                    "Authors": [
+                        "gmcnaught"
+                    ],
+                    "ContentWarning": "",
+                    "Date": 1793059200,
+                    "DisplayName": "Capture the Flag",
+                    "Genres": [
+                        "Arcade",
+                        "Platformer"
+                    ],
+                    "Icon": "icons/CaptureTheFlag.jpg",
+                    "Images": [
+                        "images/CaptureTheFlag_title.jpg",
+                        "images/CaptureTheFlag_snow.jpg",
+                        "images/CaptureTheFlag_factory.jpg",
+                        "images/CaptureTheFlag_desert.jpg",
+                        "images/CaptureTheFlag_lava.mp4"
+                    ],
+                    "Index": 0,
+                    "Tags": [
+                        "1 Player",
+                        "2 Players",
+                        "3 Players",
+                        "4 Players",
+                        "Expansion Pak Required",
+                        "Libdragon",
+                        "NTSC Console",
+                        "SC64",
+                        "Source Code Available",
+                        "Supports Accurate Emulator"
+                    ],
+                    "ToolTip": "A capture-the-flag platformer for one to four players, with CPU opponents.",
+                    "URLs": [
+                        "https://github.com/gmcnaught/n64-capture-the-flag",
+                        "downloads/CaptureTheFlag.z64"
+                    ]
+                }
+            }
         },
         "pom1998": {
             "Description": "In 1998, the now defunct retro community Dextrose created the first ever Nintendo 64 homebrew competition, named Presence of Mind. Bung Enterprise Ltd. sponsored the competition, providing [Doctor V64](https://en.wikipedia.org/wiki/Doctor_V64)'s to winners of the competition, as well as some other development hardware to the top 10 entries. The top 5 entries were:\n1. <ins>Nintro 64</ins> by Split!\n2.<ins> GB</ins> by BB\n3. <ins>Mind Present</ins> by Dynamix\n4. <ins>Psycho</ins> by BB\n5. <ins>Twintris</ins> by Secret Force",
